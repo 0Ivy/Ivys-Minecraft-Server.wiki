@@ -1,4 +1,3 @@
-# How To: Making & Managing a Faction
 So you wish to start a faction, I see? Well, I hope you have it in ya. If you wish to do so, please continue with the following steps.
 
 ## Steps:
@@ -6,7 +5,7 @@ So you wish to start a faction, I see? Well, I hope you have it in ya. If you wi
 2. Next, simply do the `/f create` command, with your Faction name. `Ex. /f create NobleFaction`
 3. Then, from there, you will be able to do the `/f claim` to claim land towards your faction.
 > **Note**:
-> This will only claim a 16x16 block, or 1 chunk, of area, and it will cost 30 of your balance. It will also cost 30 (with a multiplier of 5% each time) to claim new chunks of land. To see chunk border, simultaneously press F3 + g at the same time. Do this again to toggle off.
+> This will only claim a 16x16 block, or 1 chunk, of area, and it will cost 30 of your balance. It will also cost 30 (with a multiplier of 5% each time) to claim new chunks of land. To see the chunk border, simultaneously press F3 + g at the same time. Do this again to toggle off.
 4. Once your faction is made in the server, contact a member of the Minecraft Staff team to receive a discord server template, in which you can use it to make your own discord server for your faction.
 > **Note**:
 > Read below on how you can configure your server.
