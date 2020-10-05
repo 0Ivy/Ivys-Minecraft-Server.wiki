@@ -44,6 +44,7 @@ So once you receive the Server Template link, please follow these tips/guideline
 * It is preferred though if you keep the "Server Staff" and "Factions Manager" roles are the top of the list.
 ### Bots:
 * You can add any bots you want.
+* Make sure that the Factions Manager receives the proper permissions with its default role, or make sure it receives the "Discord IT" role. If not, it will not work properly.
 ### Receiving Announcement from the Main Discord:
 * To set up your server to receive faction announcements from the main discord server, head over to the #faction-announcements channel in the main discord, click the button saying "Follow," then navigate to your server, and allow for faction announcements to be sent to #server-announcements in your discord server.
 
