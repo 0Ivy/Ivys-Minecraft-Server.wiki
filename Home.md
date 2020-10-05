@@ -9,11 +9,11 @@ We're a small community server, providing an open environment for everyone to en
 ## Table of Contents
 To get started, click an article below to start reading:
 
-## Guides:
+### Guides:
 1. [Guide: Starting out as a New Player](https://github.com/0Ivy/Ivys-Minecraft-Server/wiki/Guide:-Starting-as-a-New-Player)
 
-## How To's:
+### How To's:
 1. [How To: Making & Managing a Faction](https://github.com/0Ivy/Ivys-Minecraft-Server/wiki/How-To:-Making-&-Managing-a-Faction)
 
-## Tools:
+### Tools:
 1. [Tools: Economy Values of All Items](https://github.com/0Ivy/Ivys-Minecraft-Server/wiki/Tools:-Economy-Values-of-All-Items)
